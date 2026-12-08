@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Millennium Smiles | Implants, TMJ & Airway Dentistry in Frisco, TX</title>
+  <meta name="description" content="Demo site for Millennium Smiles. Dr. Dunia Korous, DDS. Dental implants, TMJ, sleep apnea and airway care in Frisco, TX." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0d1f1b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Geist+Mono:wght@400;500&family=Geist:wght@300..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#care">Skip to content</a>
+  <div class="demo-ribbon" role="status"><span></span>Demo preview</div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Millennium Smiles, home">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="4" cy="16" r="1.6" /><circle cx="5.1" cy="11.3" r="1.6" /><circle cx="8" cy="7.9" r="1.6" />
+        <circle cx="12" cy="6.6" r="1.6" /><circle cx="16" cy="7.9" r="1.6" /><circle cx="18.9" cy="11.3" r="1.6" />
+        <circle cx="20" cy="16" r="1.6" />
+      </svg>
+      <span class="brand-text">
+        <strong>Millennium Smiles</strong>
+        <small>Frisco, Texas</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#care">Care</a>
+      <a href="#doctor">Dr. Korous</a>
+      <a href="#stories">Stories</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="phone" href="tel:+14692008123">(469) 200-8123</a>
+      <a class="btn btn-ink btn-sm" href="#book">Book a visit</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#care">Care</a>
+    <a href="#doctor">Dr. Korous</a>
+    <a href="#stories">Stories</a>
+    <a href="#visit">Visit</a>
+    <a href="#book">Book a visit</a>
+    <a class="mobile-phone" href="tel:+14692008123">(469) 200-8123</a>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <p class="eyebrow on-dark">Implants <i>/</i> TMJ <i>/</i> Sleep apnea <i>/</i> Airway</p>
+          <h1>
+            <span class="line"><span>One exam.</span></span>
+            <span class="line"><span>One 3D scan.</span></span>
+            <span class="line serif"><span>Smile, jaw and breath, planned together.</span></span>
+          </h1>
+          <p class="lede">
+            Dr. Dunia Korous, DDS, FICOI, MICOI cares for implants, jaw pain and sleep from the same visit, so treatment starts with the cause.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-glow" href="#book">Request a consultation <span class="arrow" aria-hidden="true"></span></a>
+            <a class="btn btn-ghost" href="#care">See how we treat</a>
+          </div>
+        </div>
+
+        <div class="scan" id="scanPanel">
+          <div class="scan-hud">
+            <span>CBCT · 3D volume</span>
+            <span>Illustration</span>
+          </div>
+          <canvas id="scan" role="img" aria-label="Rotating wireframe of teeth, jaw joints and airway, the three things one 3D scan shows together"></canvas>
+          <div class="scan-sweep" aria-hidden="true"></div>
+          <div class="scan-foot">
+            <div class="scan-tabs" role="group" aria-label="Highlight part of the scan">
+              <button type="button" id="layerSmile" data-layer="smile" aria-pressed="true">Smile</button>
+              <button type="button" id="layerJaw" data-layer="jaw" aria-pressed="false">Jaw</button>
+              <button type="button" id="layerBreath" data-layer="breath" aria-pressed="false">Breath</button>
+            </div>
+            <p class="scan-caption" id="scanCaption">Implants are placed on the scan first, so surgery follows a plan you have already seen.</p>
+          </div>
+        </div>
+      </div>
+
+      <dl class="hero-stats wrap">
+        <div>
+          <dt>4.9</dt>
+          <dd>Google rating from 470+ reviews</dd>
+        </div>
+        <div>
+          <dt>1,000+</dt>
+          <dd>Hours of advanced training</dd>
+        </div>
+        <div>
+          <dt>2</dt>
+          <dd>Frisco offices, same hours</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="marquee" aria-label="At every visit">
+      <div class="marquee-track">
+        <ul>
+          <li>Massage chairs</li><li>Warm towels</li><li>Same-day crowns</li><li>3D CBCT planning</li><li>New patients welcome</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Massage chairs</li><li>Warm towels</li><li>Same-day crowns</li><li>3D CBCT planning</li><li>New patients welcome</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="care">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Focused care</p>
+          <h2>Teeth, jaw and airway <em>share one plan.</em></h2>
+          <p>Jaw pain, broken teeth and poor sleep often share the same root. We check bite, joints, airway and muscle function in one visit.</p>
+        </div>
+
+        <div class="care">
+          <article class="care-row reveal">
+            <span class="care-tag">Smile</span>
+            <h3>Dental implants</h3>
+            <p>Single implants, bone grafting, sinus lifts and All-on-X full-arch care, digitally planned from your 3D scan.</p>
+            <ul>
+              <li>Fellowship &amp; Mastership, ICOI</li>
+              <li>Full-mouth reconstruction</li>
+              <li>Same-visit digital restorations</li>
+            </ul>
+          </article>
+          <article class="care-row reveal">
+            <span class="care-tag">Jaw</span>
+            <h3>TMJ &amp; jaw pain</h3>
+            <p>More than a night guard. Custom orthotics, laser therapy and myofunctional work aimed at stable jaw function and a joint that stays quiet.</p>
+            <ul>
+              <li>Locked jaw and headaches</li>
+              <li>Laser comfort protocols</li>
+              <li>Bite and airway evaluated together</li>
+            </ul>
+          </article>
+          <article class="care-row reveal">
+            <span class="care-tag">Breath</span>
+            <h3>Sleep &amp; airway</h3>
+            <p>Snoring, congestion and mouth breathing in adults and children. Expansion, oral appliances and myofunctional therapy when CPAP is not the only path.</p>
+            <ul>
+              <li>CBCT airway measurement</li>
+              <li>Vivos-style expansion</li>
+              <li>Kids’ growth and breathing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="doctor">
+      <div class="wrap split">
+        <div class="split-photos reveal">
+          <figure class="photo-main">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=80" alt="Calm, modern dental treatment room" loading="lazy" />
+            <figcaption>
+              <strong>Dr. Dunia Korous, DDS</strong>
+              <span>FICOI · MICOI · Owner</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="split-copy reveal">
+          <p class="eyebrow">Meet your dentist</p>
+          <h2>“You’ve never seen a dental office <em>like this.</em>”</h2>
+          <p>Patients say it. The space is calm and high-tech. The team treats you like the most important person in the room. Care is planned from what your scan actually shows.</p>
+          <dl class="creds">
+            <div>
+              <dt>Education</dt>
+              <dd>DDS, UT Health San Antonio. Neuroscience degree, UT Dallas.</dd>
+            </div>
+            <div>
+              <dt>Training</dt>
+              <dd>International implant surgery. TMJ evaluation with Dr. Steven Olmos. Airway work with Dr. Soroush Zaghi, MD.</dd>
+            </div>
+            <div>
+              <dt>Member</dt>
+              <dd>Academy of General Dentistry. American Academy of Cosmetic Dentistry. Fellow &amp; Master, International Congress of Oral Implantologists.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stories">
+      <div class="wrap">
+        <div class="section-head row reveal">
+          <div>
+            <p class="eyebrow">Patient voices</p>
+            <h2>Real visits. <em>Real relief.</em></h2>
+          </div>
+          <p class="rating"><strong>4.9</strong><span>on Google<br />470+ reviews</span></p>
+        </div>
+
+        <div class="stories">
+          <blockquote class="story feature reveal">
+            <figure class="pain" aria-label="Pain level went from 10 on arrival to 2 after the first treatment">
+              <div class="pain-nums" aria-hidden="true"><b>10</b><i></i><b>2</b></div>
+              <div class="pain-scale" aria-hidden="true">
+                <div class="pain-drop"></div>
+                <span class="pin pin-after"><em>After first treatment</em></span>
+                <span class="pin pin-before"><em>On arrival</em></span>
+              </div>
+              <div class="pain-axis" aria-hidden="true"><span>0</span><span>Pain level</span><span>10</span></div>
+            </figure>
+            <p>“I arrived with a pain level of 10. After just my first treatment, my pain dropped to a 2.”</p>
+            <footer><strong>F.C.</strong> TMJ, locked jaw for 18 months</footer>
+          </blockquote>
+          <blockquote class="story reveal">
+            <p>“Walking in here for an appointment is like coming home. After many dentists, this is the first place I actually enjoy coming to.”</p>
+            <footer><strong>Rick</strong> All-on-X upper arch</footer>
+          </blockquote>
+          <blockquote class="story reveal">
+            <p>“She always delivers what she promises. Two sinus lifts, six implants, and a full mouth rehab. They feel like family.”</p>
+            <footer><strong>Lisa</strong> Full-mouth reconstruction</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="wrap">
+        <div class="visit-head reveal">
+          <div>
+            <p class="eyebrow on-dark">Two Frisco offices</p>
+            <h2>Easy to get to. <em>Easy to stay with.</em></h2>
+          </div>
+          <aside class="special">
+            <span class="special-label">New patient special</span>
+            <strong>$199</strong>
+            <p>Exam, X-rays including a panoramic, and intraoral photos.</p>
+          </aside>
+        </div>
+
+        <div class="visit-grid">
+          <article class="office reveal">
+            <span class="office-tag">Office 1</span>
+            <h3>Lebanon Road</h3>
+            <p>5649 Lebanon Rd<br />Frisco, TX 75034</p>
+            <div class="office-links">
+              <a href="tel:+14692008123">(469) 200-8123</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=5649+Lebanon+Rd+Frisco+TX+75034" target="_blank" rel="noopener">Directions <span class="arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+          <article class="office reveal">
+            <span class="office-tag">Office 2</span>
+            <h3>Main Road</h3>
+            <p>8979 FM 423 #400<br />Frisco, TX 75036</p>
+            <div class="office-links">
+              <a href="tel:+19729874899">(972) 987-4899</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=8979+FM+423+%23400+Frisco+TX+75036" target="_blank" rel="noopener">Directions <span class="arrow" aria-hidden="true"></span></a>
+            </div>
+          </article>
+          <div class="hours reveal">
+            <div class="hours-head">
+              <h3>Hours</h3>
+              <span class="status" id="openStatus">Same at both offices</span>
+            </div>
+            <table>
+              <tbody>
+                <tr data-days="1"><th scope="row">Monday</th><td>7am – 4pm</td></tr>
+                <tr data-days="2"><th scope="row">Tuesday</th><td>9am – 6pm</td></tr>
+                <tr data-days="3"><th scope="row">Wednesday</th><td>9am – 6pm</td></tr>
+                <tr data-days="4"><th scope="row">Thursday</th><td>7am – 4pm</td></tr>
+                <tr data-days="5"><th scope="row">Friday</th><td>8am – 3pm</td></tr>
+                <tr data-days="6 0"><th scope="row">Weekend</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section book" id="book">
+      <div class="wrap book-grid">
+        <div class="book-copy reveal">
+          <p class="eyebrow">This is the demo</p>
+          <h2>See how patients would book, and how an AI receptionist <em>covers the hours you’re closed.</em></h2>
+          <p>This form is a preview. On a live site it would send to your team, confirm on the calendar, and let the AI receptionist reschedule when someone texts at 9pm.</p>
+          <ul class="demo-points">
+            <li>Captures name, concern and preferred office</li>
+            <li>AI chat answers hours, services and “do you take new patients?”</li>
+            <li>Built to feel like your practice, not a template</li>
+          </ul>
+          <button class="btn btn-line" type="button" id="aiOpenInline">Try the receptionist <span class="arrow" aria-hidden="true"></span></button>
+        </div>
+
+        <form class="book-form reveal" id="bookForm">
+          <div class="field">
+            <label for="fName">Full name</label>
+            <input id="fName" name="name" required placeholder="Your name" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="fContact">Phone or email</label>
+            <input id="fContact" name="contact" required placeholder="How should we reach you?" />
+          </div>
+          <fieldset class="field">
+            <legend>I’m interested in</legend>
+            <div class="pills">
+              <label><input type="radio" id="iImplants" name="interest" value="Dental implants" checked /><span>Dental implants</span></label>
+              <label><input type="radio" id="iTmj" name="interest" value="TMJ / jaw pain" /><span>TMJ / jaw pain</span></label>
+              <label><input type="radio" id="iSleep" name="interest" value="Sleep apnea & airway" /><span>Sleep apnea &amp; airway</span></label>
+              <label><input type="radio" id="iSmile" name="interest" value="Smile makeover" /><span>Smile makeover</span></label>
+              <label><input type="radio" id="iExam" name="interest" value="New patient exam" /><span>New patient exam</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field">
+            <legend>Preferred office</legend>
+            <div class="segment">
+              <label><input type="radio" id="oLebanon" name="office" value="Lebanon Road" checked /><span>Lebanon Road</span></label>
+              <label><input type="radio" id="oMain" name="office" value="Main Road" /><span>Main Road</span></label>
+              <label><input type="radio" id="oEither" name="office" value="Either" /><span>Either</span></label>
+            </div>
+          </fieldset>
+          <button class="btn btn-ink full" type="submit">Request my visit <span class="arrow" aria-hidden="true"></span></button>
+          <p class="form-note" id="formNote" aria-live="polite">Demo only. Nothing is sent to the practice.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <p>Dr. Dunia Korous, DDS<br />Implant, TMJ &amp; airway dentistry<br />Frisco, TX</p>
+        <p><a href="tel:+14692008123">Lebanon Road · (469) 200-8123</a><br /><a href="tel:+19729874899">Main Road · (972) 987-4899</a></p>
+        <p class="fine">Demo designed for review.<br />Official site: millenniumsmiles.com</p>
+      </div>
+      <p class="wordmark" aria-hidden="true">Millennium Smiles</p>
+    </div>
+  </footer>
+
+  <button class="ai-fab" id="aiFab" aria-expanded="false" aria-controls="aiPanel">
+    <span class="ai-dot"></span>
+    Ask the receptionist
+  </button>
+
+  <aside class="ai-panel" id="aiPanel" aria-label="AI receptionist">
+    <header>
+      <span class="ai-avatar" aria-hidden="true">M</span>
+      <div>
+        <strong>Maya</strong>
+        <small>AI receptionist · Demo</small>
+      </div>
+      <button type="button" id="aiClose" aria-label="Close chat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </header>
+    <div class="ai-log" id="aiLog" aria-live="polite"></div>
+    <div class="ai-suggest" id="aiSuggest">
+      <button type="button">What are your hours?</button>
+      <button type="button">Tell me about implants</button>
+      <button type="button">My jaw clicks</button>
+      <button type="button">Book a visit</button>
+    </div>
+    <form class="ai-compose" id="aiForm">
+      <input id="aiInput" autocomplete="off" placeholder="Ask about implants, TMJ, hours…" aria-label="Message" />
+      <button type="submit" aria-label="Send">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </button>
+    </form>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
